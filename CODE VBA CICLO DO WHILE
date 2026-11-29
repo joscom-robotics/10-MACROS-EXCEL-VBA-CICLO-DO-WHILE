@@ -1,1 +1,18 @@
 
+Sub CICLO_DO_WHILE()
+
+Dim i As Long
+
+i = 1
+
+ActiveSheet.Range("A" & i).Select
+
+Do While ActiveCell.Value = "A"
+
+    ActiveCell.Offset(0, 1).Value = "B"
+    i = i + 1
+    ActiveSheet.Range("A" & i).Select
+
+Loop
+
+End Sub
